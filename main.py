@@ -26,11 +26,11 @@ movies=pd.DataFrame(movies_list)
 
 similar=pickle.load(open('similar.pkl','rb'))
 
-st.title('MOVIE RECOMMENDER SYSTEM')
+st.title('MOVIE RECOMMENDATION SYSTEM')
 
-option=st.selectbox('Enter Movie Name',movies['title'].values)
+option=st.selectbox('Enter the name of any of your favourite movie',movies['title'].values)
 
-if st.button('RECOMMEND'):
+if st.button('RECOMMEND ME NOW'):
     name,poster=recommend(option)
     cols=st.columns(5)
     for i in range(5):
