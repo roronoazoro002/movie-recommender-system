@@ -2,3 +2,5 @@
 venv/
 #stop tracking large file
 similar.pkl
+
+heroku
